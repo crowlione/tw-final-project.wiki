@@ -23,4 +23,4 @@ Upon opening Procreate you will see all the current projects that are loaded int
 
 1. Press the "+" sign at the top right of your screen 
 
-<img src="https://github.com/favicon.ico" width="48">
+<img src="IMG_0113_edit_crop.jpg" width="500">
