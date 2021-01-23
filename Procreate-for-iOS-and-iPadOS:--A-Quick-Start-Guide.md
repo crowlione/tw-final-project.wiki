@@ -38,4 +38,13 @@ You are now ready to start creating art!
 
 ## The Tools 
 
+There are 5 main tools you will be using:
+
+![Toolbar](https://github.com/crowlione/tw-final-project/blob/main/Toolbar.jpg)
+
+* Brush Tool
+* Smudge Tool
+* Eraser Tool
+* Layers Panel
+* Color Picker
 
