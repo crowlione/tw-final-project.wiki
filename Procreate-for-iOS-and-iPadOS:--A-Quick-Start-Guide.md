@@ -25,6 +25,5 @@ Upon opening Procreate you will see all the current projects that are loaded int
 
 <img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0113_edit_crop.jpg" alt="Locating the + sign" width="660">
 
-2. Choose one of the provided default sizes or create a custom canvas
-
+2. Choose one of the provided default sizes or create a custom canvas by pressing  <img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0113_edit_crop.jpg" alt="Locating the + sign" width="660">
  
