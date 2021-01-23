@@ -34,4 +34,8 @@ Upon opening Procreate you will see all the current projects that are loaded int
 
 You are now ready to start creating art!
 
- 
+# Task 2: Overview of the basic functions
+
+## The Tools 
+
+
