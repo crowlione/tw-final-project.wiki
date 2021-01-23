@@ -7,8 +7,9 @@ The aim of Procreate is to recreate the natural feel of physical drawing, while 
 
 ## Table of Contents
 
-bah bla
-
+1. [Prerequsities](#Prerequisities)
+1. [Task 1: Choosing the canvas for your first project](#Task-1-:-Choosing-the-canvas-for-your-first-project)
+ 
 # Prerequisities
 
 In order to use the Procreate App you will need an Apple device - an iPad(preferable) or an iPhone. The application is available under a different name for iPhone - _Procreate Pocket_, however its features will not be discussed in this documentation. 
@@ -23,9 +24,14 @@ Upon opening Procreate you will see all the current projects that are loaded int
 
 1. Press the "+" sign at the top right of your screen 
 
-<img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0113_edit_crop.jpg" alt="Locating the + sign" width="660">
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0113_edit_crop.jpg" alt="Locating the + sign" width="660"></kbd>
 
 2. Choose one of the provided default sizes or create a custom canvas by pressing    <img src="https://github.com/crowlione/tw-final-project/blob/main/icon-1.jpg" alt="Custom canvas icon" width="30"> and then _Create_.
 
-3. You will see the blank canvas appear on the main page. Press it and the workspace for your new project will be loaded.
+3. You will see the blank canvas appear on the main page. Press it and the workspace for your new project will be loaded. It will look like this:
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0115.PNG" alt="Blank canvas screen" width="660" border="1px"></kbd>
+
+You are now ready to start creating art!
+
  
