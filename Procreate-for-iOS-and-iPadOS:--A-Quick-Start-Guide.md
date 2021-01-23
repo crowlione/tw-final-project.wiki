@@ -23,4 +23,4 @@ Upon opening Procreate you will see all the current projects that are loaded int
 
 1. Press the "+" sign at the top right of your screen 
 
-<img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0113_edit_crop.jpg" width="500">
+<img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0113_edit_crop.jpg" width="600">
