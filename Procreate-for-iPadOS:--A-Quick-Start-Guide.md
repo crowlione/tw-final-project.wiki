@@ -89,6 +89,20 @@ The layers are a powerful concept that help you separate your work. You can work
 
 With the Color Picker you can change the color of your brush, create different swatches and color palettes. 
 
+### How to choose colors:
+
+1. Click on the **Color Picker icon** <img src="https://github.com/crowlione/tw-final-project/blob/main/color-picker.jpg" alt="Brush icon" width="30">
+
+You will see the Classic overview:
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0120.PNG
+" alt="Color Picker Preview" width="550"></kbd>
+
+2. Click and drag on the color wheel until you find your desired color.  
+3. Drag over the **Hue**, **Saturation** or **Lightness** bars to change each of those values respectively.
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/hue-sat-light.jpg" alt="Hue, Saturation and Lightness" width="550"></kbd>
+
 
 
 
