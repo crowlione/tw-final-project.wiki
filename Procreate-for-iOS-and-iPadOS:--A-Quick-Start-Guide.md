@@ -74,7 +74,7 @@ The layers are a powerful concept that help you separate your work. You can work
 
 ### To create a new layer:
 
-Click on the **Layers icon**
+Click on the **Layers icon**  <img src="https://github.com/crowlione/tw-final-project/blob/main/layers-icon.jpg" alt="Brush icon" width="30">
 
 
 
