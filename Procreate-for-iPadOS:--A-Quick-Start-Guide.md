@@ -13,7 +13,13 @@ The aim of Procreate is to recreate the natural feel of physical drawing, while 
    * [The Brush, Smudge and Eraser Tools](#The-Brush-,-Smudge-and-Eraser-Tools)
    * [The Layers Panel](#The-Layers-Panel)
    * [The Color Picker](#The-Color-Picker)
- 
+1. [Task 3: Overview of the Left Navigation](#Task-3-:-Overview-of-the-Left-Navigation)
+   * [Gallery](#Gallery)
+   * [The Actions Panel](#The-Actions-Panel)
+     [How to export your project](#How-to-export-your-project-:)
+   * [The Adjustments Panel](#The-Adjustments-Panel)
+   * [Selections](#Selections)
+   * [Transform](#Transform) 
 # Prerequisities
 
 In order to use the Procreate App you will need an Apple device - an iPad(preferable) or an iPhone. The application is available under a different name for iPhone - _Procreate Pocket_, however its features will not be discussed in this documentation. 
@@ -104,8 +110,55 @@ You will see the Classic overview:
 
 <kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/hue-sat-light.jpg" alt="Hue, Saturation and Lightness" width="550"></kbd>
 
-4. You will see a preview of your chosen color on the **Color Picker icon**
+4. You will see a preview of your chosen color on the **Color Picker** icon
 
+# Task 3: Overview of the Left Navigation
 
+On the top left side of your screen are located more features that are used quite often.
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/leftside-navi.jpg" alt="Left Navigation Preview" width="550"></kbd>
+
+## Gallery
+
+By pressing **Gallery** you will be redirected back to the main page of Procreate. There, you can either select another existing project to work on or [create a new project](#Task-1-:-Choosing-the-canvas-for-your-first-project).
+
+## The Actions Panel
+
+The **Actions Panel** contains all the setting for your project. Here you can:
+
+* Add existing files to the current project
+* Adjust your canvas
+* Share or export your project
+* Preview the screenrecording of your painting process
+* Toggle preferences 
+* Get additional support
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/actions-panel.jpg" alt="Actions Panel Preview" width="550"></kbd>
+
+### How to export your project:
+
+1. Select **Share** from the **Actions Panel**
+1. Choose the file format you want to export your project in under **Share image**
+1. Select a destination for your file
+
+## The Adjustments Panel
+
+In the **Adjustments Panel** you can add different effects to the content of your canvas. You can choose from professional image and special effects,  industry-level color adjustment and a variety of blur options.
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/adjustments-panel.jpg" alt="Adjustments Panel Preview" width="550"></kbd>
+
+## Selections
+
+With the **Selection Tool** you can adjust any part of your image. There are four selection methods:
+* Automatic - use pre-set sizes to select your image accordingly
+* Freehand - draw a custom selection shape 
+* Rectangle
+* Ellipse 
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0122.PNG" alt="Selections Panel Preview" width="550"></kbd>
+
+## Transform
+
+With the **Transform Tool** you can stretch, move and manipulate any part of your project.
 
 
