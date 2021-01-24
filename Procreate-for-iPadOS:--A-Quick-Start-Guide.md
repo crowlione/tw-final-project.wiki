@@ -12,6 +12,7 @@ The aim of Procreate is to recreate the natural feel of physical drawing, while 
 1. [Task 2: Overview of the Toolbar](#Tas-2-:-Overview-of-the-Toolbar)
    * [The Brush, Smudge and Eraser Tools](#The-Brush-,-Smudge-and-Eraser-Tools)
    * [The Layers Panel](#The-Layers-Panel)
+   * [The Color Picker](#The-Color-Picker)
  
 # Prerequisities
 
@@ -98,10 +99,12 @@ You will see the Classic overview:
 <kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0120.PNG
 " alt="Color Picker Preview" width="550"></kbd>
 
-2. Click and drag on the color wheel until you find your desired color.  
-3. Drag over the **Hue**, **Saturation** or **Lightness** bars to change each of those values respectively.
+2. Click and drag on the color wheel until you find your desired color  
+3. Drag over the **Hue**, **Saturation** or **Lightness** bars to change each of those values respectively
 
 <kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/hue-sat-light.jpg" alt="Hue, Saturation and Lightness" width="550"></kbd>
+
+4. You will see a preview of your chosen color on the **Color Picker icon**
 
 
 
