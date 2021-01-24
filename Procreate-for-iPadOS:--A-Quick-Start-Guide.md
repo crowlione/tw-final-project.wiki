@@ -23,6 +23,8 @@ The aim of Procreate is to recreate the natural feel of physical drawing, while 
    * [The Adjustments Panel](#The-Adjustments-Panel)
    * [Selections](#Selections)
    * [Transform](#Transform) 
+1. [Task 4: How to change the size and opacity of the brush](#Task-4-:-How-to-change-the-size-and-opacity-of-the-brush)
+
 # Prerequisities
 
 In order to use the Procreate App you will need an Apple device - an iPad(preferable) or an iPhone. The application is available under a different name for iPhone - _Procreate Pocket_, however its features will not be discussed in this documentation. 
@@ -164,15 +166,15 @@ With the **Selection Tool** you can adjust any part of your image. There are fou
 
 With the **Transform Tool** you can stretch, move and manipulate any part of your project.
 
-# Task 3: How to change the size and opacity of the brush
+# Task 4: How to change the size and opacity of the brush
 
 Changing the size and opacity of the brush is crucial for your work. This is how you do it:
 
 1. Navigate the panel on the left side of your screen
 
-<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/slider.jpg" alt="Size and opacity slider" height="500"></kbd>
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/slider.jpg" alt="Size and opacity slider" height="400"></kbd>
 
-1. Glide the top slider up or down to respectively increase or decrease the size of the brush
-1. Glude the bottom slider up or down to respectively increase or decrease the opacity of the brush
+2. Glide the top slider up or down to respectively increase or decrease the **size** of the brush
+3. Glude the bottom slider up or down to respectively increase or decrease the **opacity** of the brush
 
 
