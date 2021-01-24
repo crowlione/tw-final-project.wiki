@@ -11,15 +11,15 @@ The aim of Procreate is to recreate the natural feel of physical drawing, while 
 1. [Task 1: Choosing the canvas for your first project](#Task-1-:-Choosing-the-canvas-for-your-first-project)
 1. [Task 2: Overview of the Toolbar](#Tas-2-:-Overview-of-the-Toolbar)
    * [The Brush, Smudge and Eraser Tools](#The-Brush-,-Smudge-and-Eraser-Tools)
-       > [How to pick a brush](#In-order-to-pick-a-brush-*-:)
+       * [How to pick a brush](#In-order-to-pick-a-brush-*-:)
    * [The Layers Panel](#The-Layers-Panel)
-       > [How to create a new layer](#To-create-a-new-layer-:)
+       * [How to create a new layer](#To-create-a-new-layer-:)
    * [The Color Picker](#The-Color-Picker)
-       > [How to choose colors](#How-to-choose-colors-:)
+       * [How to choose colors](#How-to-choose-colors-:)
 1. [Task 3: Overview of the Left Navigation](#Task-3-:-Overview-of-the-Left-Navigation)
    * [Gallery](#Gallery)
    * [The Actions Panel](#The-Actions-Panel)
-       > [How to export your project](#How-to-export-your-project-:)
+       * [How to export your project](#How-to-export-your-project-:)
    * [The Adjustments Panel](#The-Adjustments-Panel)
    * [Selections](#Selections)
    * [Transform](#Transform) 
@@ -163,5 +163,16 @@ With the **Selection Tool** you can adjust any part of your image. There are fou
 ## Transform
 
 With the **Transform Tool** you can stretch, move and manipulate any part of your project.
+
+# Task 3: How to change the size and opacity of the brush
+
+Changing the size and opacity of the brush is crucial for your work. This is how you do it:
+
+1. Navigate the panel on the left side of your screen
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/slider.jpg" alt="Size and opacity slider" height="500"></kbd>
+
+1. Glide the top slider up or down to respectively increase or decrease the size of the brush
+1. Glude the bottom slider up or down to respectively increase or decrease the opacity of the brush
 
 
