@@ -56,7 +56,9 @@ In order to pick a brush:
 
 1. Click on the **Brush icon**
 
-1. Choose a bursh category you find interesting fron the drop-down panel
+1. Choose a bursh category you find interesting from the left side of the drop-down panel
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/brushes.jpg" alt="Brush Panel Preview" width="550"></kbd>
 
 1. You will see a preview of how the brush looks on the right side of the panel
 
