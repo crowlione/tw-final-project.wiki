@@ -22,29 +22,51 @@ Upon opening Procreate you will see all the current projects that are loaded int
 
 ### To create a new blank project:
 
-1. Press the "+" sign at the top right of your screen 
+1. Press the **"+"** sign at the top right of your screen 
 
-<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0113_edit_crop.jpg" alt="Locating the + sign" width="660"></kbd>
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0113_edit_crop.jpg" alt="Locating the + sign" width="550"></kbd>
 
-2. Choose one of the provided default sizes or create a custom canvas by pressing    <img src="https://github.com/crowlione/tw-final-project/blob/main/icon-1.jpg" alt="Custom canvas icon" width="30"> and then _Create_.
+2. Choose one of the provided default sizes or create a custom canvas by pressing    <img src="https://github.com/crowlione/tw-final-project/blob/main/icon-1.jpg" alt="Custom canvas icon" width="30"> and then **Create**.
 
 3. You will see the blank canvas appear on the main page. Press it and the workspace for your new project will be loaded. It will look like this:
 
-<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0115.PNG" alt="Blank canvas screen" width="660" border="1px"></kbd>
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0115.PNG" alt="Blank canvas screen" width="550"></kbd>
 
 You are now ready to start creating art!
 
-# Task 2: Overview of the basic functions
+# Task 2: Overview of the Tools panel
 
-## The Tools 
+There are 5 main tools you will be using, as follows:
 
-There are 5 main tools you will be using:
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/Toolbar.jpg" alt="Toolbar Preview" width="550"></kbd>
 
-![Toolbar](https://github.com/crowlione/tw-final-project/blob/main/Toolbar.jpg)
+* Brush Tool - for painting
+* Smudge Tool - for "smudging" or blending the paintstrokes together
+* Eraser Tool - for erasing paintstrokes
+* Layers Panel - for controlling the layers of your project
+* Color Picker - for choosing colors
 
-* Brush Tool
-* Smudge Tool
-* Eraser Tool
-* Layers Panel
-* Color Picker
+## The Brush, Smudge and Eraser Tools
+
+### Choosing a brush:
+
+The **Brush**, **Smudge** and **Eraser Tool** all share the same set of brushes that can be used. There is a wide range of brushes prebuilt into Procreate that are at your disposal. 
+
+In order to pick a brush:
+
+1. Click on the **Brush icon**
+
+1. Choose a bursh category you find interesting fron the drop-down panel
+
+1. You will see a preview of how the brush looks on the right side of the panel
+
+1. Click on the **Brush icon** again to close the panel
+
+1. Start painting on the canvas
+
+
+
+
+
+
 
