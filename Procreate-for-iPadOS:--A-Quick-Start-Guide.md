@@ -24,6 +24,8 @@ The aim of Procreate is to recreate the natural feel of physical drawing, while 
    * [Selections](#Selections)
    * [Transform](#Transform) 
 1. [Task 4: How to change the size and opacity of the brush](#Task-4-How-to-change-the-size-and-opacity-of-the-brush)
+1. [References](#References)
+   * [Basic shortcuts and gestures](#Basic-shortcuts-and-gestures)
 
 # Prerequisities
 
@@ -177,4 +179,24 @@ Changing the size and opacity of the brush is crucial for your work. This is how
 2. Glide the top slider up or down to respectively increase or decrease the **size** of the brush
 3. Glude the bottom slider up or down to respectively increase or decrease the **opacity** of the brush
 
+# References
+
+Here you will find additional information that you might find useful. You can always come back to this page for reference while using the Procreate App.
+
+### Basic shortcuts and gestures
+
+| FUNCTION | GESTURE |
+|--- | --- |
+| Zoom In | Pinch 2 fingers outwards |
+| Zoom Out | Pinch 2 fingers inwards |
+| Undo | Tap screen with 2 fingers |
+| Continuous Undo | Hold down with 2 fingers |
+| Redo | Tap screen with 3 fingers |
+| Continuous Redo | Hold down with 3 fingers |
+| Rotate | Twist with 2 fingers |
+| Eye Dropper | Tap & hold 1 finger on color |
+| Erase Layer | Wiggle 3 fingers |
+| Normal Size | Pinch 2 fingers closed |
+| Cut/Copy/Paste | Swipe down with 3 fingers |
+| Full Screen | Tap with 4 fingers |
 
