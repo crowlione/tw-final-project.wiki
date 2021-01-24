@@ -11,6 +11,7 @@ The aim of Procreate is to recreate the natural feel of physical drawing, while 
 1. [Task 1: Choosing the canvas for your first project](#Task-1-:-Choosing-the-canvas-for-your-first-project)
 1. [Task 2: Overview of the Toolbar](#Tas-2-:-Overview-of-the-Toolbar)
    * [The Brush, Smudge and Eraser Tools](#The-Brush-,-Smudge-and-Eraser-Tools)
+   * [The Layers Panel](#The-Layers-Panel)
  
 # Prerequisities
 
@@ -74,9 +75,19 @@ The layers are a powerful concept that help you separate your work. You can work
 
 ### To create a new layer:
 
-Click on the **Layers icon**  <img src="https://github.com/crowlione/tw-final-project/blob/main/layers-icon.jpg" alt="Brush icon" width="30">
+1. Click on the **Layers icon**  <img src="https://github.com/crowlione/tw-final-project/blob/main/layers-icon.jpg" alt="Brush icon" width="30">
 
+2. Click on the **"+"** sign 
 
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/layers-panel.jpg" alt="Brush Panel Preview" width="550"></kbd>
+
+3. Double click on the new layer that showed up below in order to rename it (optional)
+
+**Tip:** You can long press and drag the layers to change their positions.
+
+## The Color Picker
+
+With the Color Picker you can change the color of your brush, create different swatches and color palettes. 
 
 
 
