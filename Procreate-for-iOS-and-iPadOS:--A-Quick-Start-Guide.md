@@ -9,6 +9,8 @@ The aim of Procreate is to recreate the natural feel of physical drawing, while 
 
 1. [Prerequsities](#Prerequisities)
 1. [Task 1: Choosing the canvas for your first project](#Task-1-:-Choosing-the-canvas-for-your-first-project)
+1. [Task 2: Overview of the Toolbar](#Tas-2-:-Overview-of-the-Toolbar)
+   * [The Brush, Smudge and Eraser Tools](#The-Brush-,-Smudge-and-Eraser-Tools)
  
 # Prerequisities
 
@@ -34,7 +36,7 @@ Upon opening Procreate you will see all the current projects that are loaded int
 
 You are now ready to start creating art!
 
-# Task 2: Overview of the Tools panel
+# Task 2: Overview of the Toolbar
 
 There are 5 main tools you will be using, as follows:
 
@@ -48,24 +50,31 @@ There are 5 main tools you will be using, as follows:
 
 ## The Brush, Smudge and Eraser Tools
 
-### Choosing a brush:
-
 The **Brush**, **Smudge** and **Eraser Tool** all share the same set of brushes that can be used. There is a wide range of brushes prebuilt into Procreate that are at your disposal. 
 
-In order to pick a brush:
+### In order to pick a brush*:
 
-1. Click on the **Brush icon**
+1. Click on the **Brush icon**   <img src="https://github.com/crowlione/tw-final-project/blob/main/Brush-icon.jpg" alt="Brush icon" width="30">
 
-1. Choose a bursh category you find interesting from the left side of the drop-down panel
+2. Choose a bursh category you find interesting from the left side of the drop-down panel
 
 <kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/brushes.jpg" alt="Brush Panel Preview" width="550"></kbd>
 
-1. You will see a preview of how the brush looks on the right side of the panel
+3. You will see a preview of how the brush looks on the right side of the panel
 
-1. Click on the **Brush icon** again to close the panel
+4. Click on the **Brush icon** again to close the panel
 
-1. Start painting on the canvas
+5. Start painting on the canvas
 
+\* _The same brushes are available for the **Smudge** and **Eraser Tools**. The panels are identical._
+
+## The Layers Panel
+
+The layers are a powerful concept that help you separate your work. You can work on each layer individually and alter its contet without affecting whatever is on the other layers. 
+
+### To create a new layer:
+
+Click on the **Layers icon**
 
 
 
