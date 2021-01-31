@@ -81,7 +81,31 @@ To be able to choose a brush you need to have a project opened in Procreate.
 
 You have now picked the brush and will be able to paint on the canvas.
 
-# TA
+# Task 3: Creating a new layer
+
+The layers are a powerful concept that help you separate your work. You can work on each layer individually and alter its contet without affecting whatever is on the other layers. 
+
+### Prerequisities:
+
+To be able to create a new layer you need to have a project opened in Procreate.
+
+### Steps:
+
+1. Click on the **Layers icon**  <img src="https://github.com/crowlione/tw-final-project/blob/main/layers-icon.jpg" alt="Brush icon" width="30">
+
+2. Click on the **"+"** sign 
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/layers-panel.jpg" alt="Brush Panel Preview" width="550"></kbd>
+
+3. The new layer you created will show up highlighted in the panel.
+
+4. Double click on the new layer that showed up below in order to rename it (optional)
+
+**Tip:** You can long press and drag the layers to change their positions.
+
+### Results:
+
+You are now painting on the selected new layer.
 
 There are 5 main tools you will be using, as follows:
 
@@ -109,7 +133,7 @@ The layers are a powerful concept that help you separate your work. You can work
 
 3. Double click on the new layer that showed up below in order to rename it (optional)
 
-**Tip:** You can long press and drag the layers to change their positions.
+
 
 ## The Color Picker
 
