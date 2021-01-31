@@ -1,9 +1,9 @@
 # Concept: What is Procreate?
 
-Procreate is a raster graphics editor app for digital painting developed and published by Savage Interactive for iOS and iPadOS. It is designed in response to the artistic possibilities of the Apple iPad. 
+Procreate is a raster graphics editor app for digital painting developed and published by Savage Interactive for iOS and iPadOS. 
 The aim of Procreate is to recreate the natural feel of physical drawing, while providing all the advantages of a digital platform.
 
-**In this Start Guide you will get to know the basic features of Procreate, so that you can create amazing graphics of your own!**
+**In this Start Guide you will learn how to perform basic tasks in Procreate, so that you can create amazing graphics of your own!**
 
 ## Table of Contents
 
@@ -33,11 +33,13 @@ In order to use the Procreate App you will need an Apple device - an iPad(prefer
 
 Before starting a project of your own, you will first need the Procreate App installed on your device. You can purchase the application through the Apple Store on your respective device.
 
-# Task 1: Choosing the canvas for your first project
+# Task 1: Creating a new blank project
 
-Upon opening Procreate you will see all the current projects that are loaded into the app. The defaults are 3 pre-made projects. 
+### Prerequisities:
 
-### To create a new blank project:
+In order to create a new project you first need to have Procreate open on your device.
+
+### Steps:
 
 1. Press the **"+"** sign at the top right of your screen 
 
@@ -45,29 +47,25 @@ Upon opening Procreate you will see all the current projects that are loaded int
 
 2. Choose one of the provided default sizes or create a custom canvas by pressing    <img src="https://github.com/crowlione/tw-final-project/blob/main/icon-1.jpg" alt="Custom canvas icon" width="30"> and then **Create**.
 
-3. You will see the blank canvas appear on the main page. Press it and the workspace for your new project will be loaded. It will look like this:
+3. You will see the blank canvas appear on the main page. Tap it once.
+
+### Result:
+
+The workspace for your new project will be loaded. It will look like this:
 
 <kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0115.PNG" alt="Blank canvas screen" width="550"></kbd>
 
 You are now ready to start creating art!
 
-# Task 2: Overview of the Toolbar
-
-There are 5 main tools you will be using, as follows:
-
-<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/Toolbar.jpg" alt="Toolbar Preview" width="550"></kbd>
-
-* Brush Tool - for painting
-* Smudge Tool - for "smudging" or blending the paintstrokes together
-* Eraser Tool - for erasing paintstrokes
-* Layers Panel - for controlling the layers of your project
-* Color Picker - for choosing colors
-
-## The Brush, Smudge and Eraser Tools
+# Task 2: Picking a brush
 
 The **Brush**, **Smudge** and **Eraser Tool** all share the same set of brushes that can be used. There is a wide range of brushes prebuilt into Procreate that are at your disposal. 
 
-### In order to pick a brush*:
+### Prerequisities:
+
+To be able to choose a brush you need to have a project opened in Procreate.
+
+### Steps:
 
 1. Click on the **Brush icon**   <img src="https://github.com/crowlione/tw-final-project/blob/main/Brush-icon.jpg" alt="Brush icon" width="30">
 
@@ -79,7 +77,21 @@ The **Brush**, **Smudge** and **Eraser Tool** all share the same set of brushes 
 
 4. Click on the **Brush icon** again to close the panel
 
-5. Start painting on the canvas
+### Results:
+
+You have now picked the brush and will be able to paint on the canvas.
+
+# TA
+
+There are 5 main tools you will be using, as follows:
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/Toolbar.jpg" alt="Toolbar Preview" width="550"></kbd>
+
+* Brush Tool - for painting
+* Smudge Tool - for "smudging" or blending the paintstrokes together
+* Eraser Tool - for erasing paintstrokes
+* Layers Panel - for controlling the layers of your project
+* Color Picker - for choosing colors
 
 \* _The same brushes are available for the **Smudge** and **Eraser Tools**. The panels are identical._
 
