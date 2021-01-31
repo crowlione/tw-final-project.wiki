@@ -111,7 +111,7 @@ You are now painting on the selected new layer.
 
 ### Prerequisities:
 
-To be able to choose a brush you need to have a project opened in Procreate.
+To be able to pick a color you need to have a project opened in Procreate.
 
 ### Steps:
 
@@ -133,6 +133,9 @@ You will see a preview of your chosen color on the **Color Picker** icon and you
 
 # Task 5: Changing the size and opacity of the brush
 
+### Prerequisities:
+
+To be able to changed the size and opacity of your brush you need to have a project opened in Procreate and a chosen brush.
 
 ### Steps:
 
@@ -143,6 +146,11 @@ You will see a preview of your chosen color on the **Color Picker** icon and you
 2. Glide the top slider up or down to respectively increase or decrease the **size** of the brush
 3. Glude the bottom slider up or down to respectively increase or decrease the **opacity** of the brush
 
+### Result:
+
+The size and opacity have been changed and the brush paints smaller/bigger or darker/lighter strokes.
+
+# Task 6: Exporting your project
 
 
 There are 5 main tools you will be using, as follows:
