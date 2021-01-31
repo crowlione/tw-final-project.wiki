@@ -77,7 +77,7 @@ To be able to choose a brush you need to have a project opened in Procreate.
 
 4. Click on the **Brush icon** again to close the panel
 
-### Results:
+### Result:
 
 You have now picked the brush and will be able to paint on the canvas.
 
@@ -103,9 +103,47 @@ To be able to create a new layer you need to have a project opened in Procreate.
 
 **Tip:** You can long press and drag the layers to change their positions.
 
-### Results:
+### Result:
 
 You are now painting on the selected new layer.
+
+# Task 4: Picking a color
+
+### Prerequisities:
+
+To be able to choose a brush you need to have a project opened in Procreate.
+
+### Steps:
+
+1. Click on the **Color Picker icon** <img src="https://github.com/crowlione/tw-final-project/blob/main/color-picker.jpg" alt="Brush icon" width="30">
+
+You will see the Classic overview:
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/IMG_0120.PNG
+" alt="Color Picker Preview" width="550"></kbd>
+
+2. Click and drag on the color wheel until you find your desired color  
+3. Drag over the **Hue**, **Saturation** or **Lightness** bars to change each of those values respectively
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/hue-sat-light.jpg" alt="Hue, Saturation and Lightness" width="550"></kbd>
+
+### Result:
+
+You will see a preview of your chosen color on the **Color Picker** icon and your brush will paint with it.
+
+# Task 5: Changing the size and opacity of the brush
+
+
+### Steps:
+
+1. Navigate the panel on the left side of your screen
+
+<kbd><img src="https://github.com/crowlione/tw-final-project/blob/main/slider.jpg" alt="Size and opacity slider" height="400"></kbd>
+
+2. Glide the top slider up or down to respectively increase or decrease the **size** of the brush
+3. Glude the bottom slider up or down to respectively increase or decrease the **opacity** of the brush
+
+
 
 There are 5 main tools you will be using, as follows:
 
